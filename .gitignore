@@ -1,0 +1,19 @@
+# Build & binaries
+build/
+install/
+log/
+.deps/
+*.raucb
+
+# Python
+__pycache__/
+*.pyc
+
+# Editor/OS
+.vscode/
+.idea/
+.DS_Store
+
+# Docker
+docker-data/
+.env

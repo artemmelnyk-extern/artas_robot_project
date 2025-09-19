@@ -1,0 +1,10 @@
+[Unit]
+Description=RAUC demo: hello
+After=multi-user.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/env bash /opt/rauc-demo/hello.sh
+
+[Install]
+WantedBy=multi-user.target
